@@ -1,0 +1,42 @@
+
+.list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 5px;
+    gap: 50px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    top: 5px;
+}
+
+
+
+
+.list a {
+    text-decoration: none;
+    color: #483D8B;
+}
+
+.list a:hover,
+.list a.active {
+     color: #4B0082;
+    padding-bottom: 0.25rem;
+    border-bottom: 4px solid #4B0082;
+}
+
+.logout-btn{
+    background-color: #483D8B;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    position: relative;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+     cursor: pointer;
+    left: 1150px;
+    top: -20px;
+}

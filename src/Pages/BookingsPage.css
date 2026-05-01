@@ -1,0 +1,21 @@
+.bookings-list-ul{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 5px;
+  margin: 80px;
+  list-style: none;
+}
+
+.bookings-list-heading{
+  text-align: center;
+  color: #483D8B;
+}
+
+.no-bookings{
+  text-align: center;
+    color: #483D8B;
+    font-weight: bold;
+    font-size: 20px;
+    position: relative;
+    top: 20px;
+}

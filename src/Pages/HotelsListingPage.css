@@ -1,0 +1,70 @@
+.hotels-list-ul{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 100px 5px;
+  margin: 80px;
+  list-style: none;
+}
+
+.hotels-list-heading{
+    color: #483D8B;
+    text-align: center;
+}
+
+.hotels-list-form {
+  max-width: 300px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9f9fb; /* light background for contrast */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.hotels-list-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #483D8B; /* Dark Slate Blue */
+  position: relative;
+  left: 15px;
+}
+
+.hotels-list-form input {
+  width: 250px;
+  padding: 0.6rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  position: relative;
+  left: 15px;
+}
+
+.hotels-list-form input:focus {
+  border-color: #663399; /* Rebecca Purple */
+  outline: none;
+  box-shadow: 0 0 5px rgba(102,51,153,0.4);
+}
+
+.hotels-list-form button {
+  width: 150px;
+  padding: 0.8rem;
+  background-color: #483D8B; /* Dark Slate Blue */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  position: relative;
+  left: 65px;
+}
+
+.hotels-list-form button:hover {
+  background-color: #4B0082; /* Indigo */
+  transform: scale(1.03);
+}
